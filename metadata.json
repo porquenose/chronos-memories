@@ -1,0 +1,8 @@
+
+{
+  "name": "Chronos Memories",
+  "description": "A nostalgic calendar app that surfaces pre-defined local memories from years past. Relive moments on the exact day they happened.",
+  "requestFramePermissions": [
+    "camera"
+  ]
+}
